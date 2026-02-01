@@ -59,6 +59,21 @@ python predict.py --tasks <PATH_TO_THEIR_TASKS.json> --circuits <PATH_TO_THEIR_Q
 
 ---
 
-## 3. 📂 What to Show (If Asked)
-*   **If date asked for code**: Show `predict.py`. It's clean and has the chaining logic.
-*   **If asked for error analysis**: Open `model_report.md`. It shows the exact breakdown.
+## 4. 🧠 Technical Deep Dive (Cheat Sheet)
+
+**Q: What Models did you use?**
+*   **Threshold**: Random Forest Classifier.
+*   **Runtime**: Random Forest Regressor.
+    *   *Why?* We tested XGBoost and Gradient Boosting, but Random Forest was the most robust against overfitting on this small dataset (~144 samples).
+
+**Q: Which feature had the biggest impact?**
+1.  **For Runtime**: The **Predicted Threshold** was the #1 predictor.
+    *   *Insight*: A circuit compressed to Threshold 1 runs 50x faster than Threshold 256. If you know the threshold, you know the time.
+2.  **For Threshold**: **Interaction Distance** (`avg_2q_dist`).
+    *   *Insight*: Circuits where qubits only talk to neighbors are easy to compress. Circuits with long-range interactions are hard (require more SWAP gates).
+
+**Q: How did you validate?**
+*   **Strategy**: "Strict Holdout".
+*   We trained on 75% of the data and locked away 25%.
+*   We only report scores on that locked 25% (66% Accuracy / 62s Error).
+
