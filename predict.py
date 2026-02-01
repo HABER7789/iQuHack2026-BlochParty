@@ -112,6 +112,9 @@ def main():
         row['t_gate_count'] = feats.get('t_gate_count', 0)
         row['s_gate_count'] = feats.get('s_gate_count', 0)
         row['clifford_gate_count'] = feats.get('clifford_gate_count', 0)
+        row['avg_2q_dist'] = feats.get('avg_2q_dist', 0)
+        row['max_2q_dist'] = feats.get('max_2q_dist', 0)
+        row['max_cutwidth'] = feats.get('max_cutwidth', 0)
         
         gates = feats.get('gates', {})
         n_2q = gates.get('cx', 0) + gates.get('cz', 0) + gates.get('cp', 0)
@@ -136,7 +139,7 @@ def main():
         
         rows.append(row)
         task_ids.append(t_id)
-
+        
     if not rows:
         print("No valid tasks processed.")
         with open(args.out, 'w') as f:

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "graphstate_indep_qiskit_30",
+    "predicted_threshold_min": 1,
+    "predicted_forward_wall_s": 0.4492876349829333
+  },
+  {
+    "id": "qnn_indep_qiskit_30",
+    "predicted_threshold_min": 16,
+    "predicted_forward_wall_s": 12.628925513149275
+  },
+  {
+    "id": "pricingcall_indep_qiskit_25",
+    "predicted_threshold_min": 8,
+    "predicted_forward_wall_s": 8.711059530042082
+  },
+  {
+    "id": "shor_9_4_indep_qiskit_18",
+    "predicted_threshold_min": 1,
+    "predicted_forward_wall_s": 7.96992481525019
+  },
+  {
+    "id": "qftentangled_indep_qiskit_130",
+    "predicted_threshold_min": 1,
+    "predicted_forward_wall_s": 111.97916357218232
+  }
+]

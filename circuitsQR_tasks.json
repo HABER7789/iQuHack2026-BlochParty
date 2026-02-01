@@ -1,0 +1,32 @@
+[
+  {
+    "id": "graphstate_indep_qiskit_30",
+    "filename": "graphstate_indep_qiskit_30.qasm",
+    "processor": "CPU",
+    "precision": "single"
+  },
+  {
+    "id": "qnn_indep_qiskit_30",
+    "filename": "qnn_indep_qiskit_30.qasm",
+    "processor": "CPU",
+    "precision": "single"
+  },
+  {
+    "id": "pricingcall_indep_qiskit_25",
+    "filename": "pricingcall_indep_qiskit_25.qasm",
+    "processor": "CPU",
+    "precision": "single"
+  },
+  {
+    "id": "shor_9_4_indep_qiskit_18",
+    "filename": "shor_9_4_indep_qiskit_18.qasm",
+    "processor": "CPU",
+    "precision": "single"
+  },
+  {
+    "id": "qftentangled_indep_qiskit_130",
+    "filename": "qftentangled_indep_qiskit_130.qasm",
+    "processor": "CPU",
+    "precision": "single"
+  }
+]
